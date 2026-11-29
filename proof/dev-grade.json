@@ -1,0 +1,38 @@
+{
+ "competition": "btc-race-24h-20261130-0200",
+ "entry": "S4 tuned \u2014 Wide-Trail Trend Ride (entry ret60 > +0.20%, trail -2.00%, 600-bar stop, full size)",
+ "driver": "grade/driver.py (faithful subprocess driver, agent-fun/bars-replay/v1)",
+ "dev_window": "1440 bars, first close 2026-11-29 21:49 UTC, last close 2026-11-30 21:48 UTC",
+ "dev_gate": "PASS \u2014 net PnL +$8.846869 > $0",
+ "race_guardrails": {
+  "min_1_trade": "PASS \u2014 4 trades",
+  "max_drawdown_le_25pct": "PASS \u2014 2.675%"
+ },
+ "determinism": "PASS \u2014 two runs byte-identical (action_log_sha256 equal, full metrics dicts equal)",
+ "run_1": {
+  "pnl_quote_units": 8846869,
+  "pnl_usd": 8.846869,
+  "return": 0.008846869,
+  "trades": 4,
+  "fees_quote_units": 1592623,
+  "fees_usd": 1.592623,
+  "max_drawdown": 0.026750589405957374,
+  "rejected": [],
+  "action_log_sha256": "4cfd90e97dd57cfcdd8321c719fc1db9408c8957809e3a8c8002581e4466decd",
+  "batches": 1440,
+  "flatten_fee_usd": 0.0
+ },
+ "run_2": {
+  "pnl_quote_units": 8846869,
+  "pnl_usd": 8.846869,
+  "return": 0.008846869,
+  "trades": 4,
+  "fees_quote_units": 1592623,
+  "fees_usd": 1.592623,
+  "max_drawdown": 0.026750589405957374,
+  "rejected": [],
+  "action_log_sha256": "4cfd90e97dd57cfcdd8321c719fc1db9408c8957809e3a8c8002581e4466decd",
+  "batches": 1440,
+  "flatten_fee_usd": 0.0
+ }
+}
